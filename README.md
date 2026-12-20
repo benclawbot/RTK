@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/258253854?v=4" alt="RTK - Rust Token Killer" width="500">
+  <img src="assets/project-house-ai-cover.webp" alt="RTK — read command output, filter noise, reduce tokens" width="100%">
 </p>
 
 <p align="center">
