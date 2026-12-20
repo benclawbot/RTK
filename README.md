@@ -103,6 +103,9 @@ rtk gain        # Should show token savings stats
 
 ```bash
 # 1. Install for your AI tool
+
+![RTK · Project House](assets/project-house-hero.webp)
+
 rtk init -g                     # Claude Code / Copilot (default)
 rtk init -g --gemini            # Gemini CLI
 rtk init -g --codex             # Codex (OpenAI)
